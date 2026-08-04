@@ -9,24 +9,15 @@ Last updated: 2026-08-04
 
 ----------
 
-This repository provides demos and practical guidance for Microsoft 365 E5
+> This repository provides demos and practical guidance for Microsoft 365 E5
 (Enterprise 5) and Microsoft 365 E7 (Enterprise 7) setup across enterprise
 scenarios.
 
-## Disclaimer
-
-These demos are intended as a guide. For official guidance, support, or more
+> [!IMPORTANT]
+> Disclaimer:
+> These demos are intended as a guide. For official guidance, support, or more
 detailed information, please refer to Microsoft official documentation or
 contact Microsoft directly.
-
-## Documentation sections
-
-- Home
-- Overview
-- Foundation
-- Implementation
-- Governance
-- Operations
 
 ## Local validation
 
@@ -52,3 +43,10 @@ Pushes to `main` trigger GitHub Actions and publish this hub to GitHub Pages.
 - [Microsoft 365 Enterprise plans](https://www.microsoft.com/en-us/microsoft-365/enterprise)
 - [Microsoft 365 licensing guidance](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/subscriptions-and-licenses)
 - [Office and Microsoft 365 service descriptions](https://learn.microsoft.com/en-us/office365/servicedescriptions/)
+
+<!-- START BADGE -->
+<div align="center">
+  <img src="https://img.shields.io/badge/Total%20views-1314-limegreen" alt="Total views">
+  <p>Refresh Date: 2026-04-08</p>
+</div>
+<!-- END BADGE -->
