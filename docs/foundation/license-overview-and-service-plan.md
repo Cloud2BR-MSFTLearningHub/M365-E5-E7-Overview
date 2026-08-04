@@ -44,6 +44,11 @@ descriptions and your commerce agreement.
 The matrix below is a planning model used by this hub. Treat it as a rollout
 guide and confirm exact product entitlement before production decisions.
 
+For dedicated service-inclusion pages, see:
+
+- [Microsoft 365 E5 (Enterprise 5) Included Services](microsoft-365-e5-included-services.md)
+- [Microsoft 365 E7 (Enterprise 7) Included Services](microsoft-365-e7-included-services.md)
+
 | Capability area | Microsoft 365 E5 (Enterprise 5) planning baseline | Microsoft 365 E7 (Enterprise 7) planning baseline |
 | --- | --- | --- |
 | Productivity and collaboration | Enterprise collaboration baseline for email, meetings, and content workflows | Enterprise collaboration plus scaled adoption patterns for complex global operations |

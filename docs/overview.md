@@ -36,6 +36,11 @@ and compliance capabilities into an integrated operating model.
 For detailed tier-by-tier rollout design, use the Foundation page:
 [License Overview and Service Plan](foundation/license-overview-and-service-plan.md).
 
+For service-level inclusion detail, use:
+
+- [Microsoft 365 E5 (Enterprise 5) Included Services](foundation/microsoft-365-e5-included-services.md)
+- [Microsoft 365 E7 (Enterprise 7) Included Services](foundation/microsoft-365-e7-included-services.md)
+
 ## Why it matters
 
 Organizations need a repeatable way to plan licensing outcomes, deploy controls,

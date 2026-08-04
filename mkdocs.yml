@@ -48,6 +48,8 @@ nav:
   - Overview: overview.md
   - Foundation:
     - License Overview and Service Plan: foundation/license-overview-and-service-plan.md
+    - Microsoft 365 E5 (Enterprise 5) Included Services: foundation/microsoft-365-e5-included-services.md
+    - Microsoft 365 E7 (Enterprise 7) Included Services: foundation/microsoft-365-e7-included-services.md
     - Capability Matrix and Workloads: foundation/capability-matrix-and-workloads.md
     - Identity and Access Baseline: foundation/identity-and-access-baseline.md
   - Implementation:
