@@ -26,6 +26,16 @@ Microsoft 365 E5 (Enterprise 5) and Microsoft 365 E7 (Enterprise 7) programs
 enable organizations to combine productivity, security, identity, endpoint,
 and compliance capabilities into an integrated operating model.
 
+## What is included at a high level
+
+| License tier | Typical inclusion scope in this hub planning model |
+| --- | --- |
+| Microsoft 365 E5 (Enterprise 5) | Enterprise baseline for identity, endpoint, security, compliance, and collaboration controls |
+| Microsoft 365 E7 (Enterprise 7) | Expanded depth for advanced operations, complex governance, and larger-scale enterprise optimization |
+
+For detailed tier-by-tier rollout design, use the Foundation page:
+[License Overview and Service Plan](foundation/license-overview-and-service-plan.md).
+
 ## Why it matters
 
 Organizations need a repeatable way to plan licensing outcomes, deploy controls,
@@ -40,6 +50,14 @@ This hub is organized into four delivery tracks:
    and phased wave deployment.
 3. Governance: data protection and policy controls.
 4. Operations: support escalation, change control, and improvement cycles.
+
+Operationally, licensing success follows a repeatable lifecycle:
+
+1. Map purchased quantities to personas and rollout waves.
+2. Assign by managed groups and phase gates.
+3. Activate service plans and baseline policies.
+4. Validate behavior through telemetry and support outcomes.
+5. Optimize assignment, controls, and operating cost over time.
 
 ## Setup across scenarios
 
