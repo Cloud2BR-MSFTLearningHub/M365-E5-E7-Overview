@@ -29,6 +29,9 @@ This page is a planning guide. Exact entitlement can vary by agreement, region,
 and add-on selection. Validate your final service list in official Microsoft
 service descriptions and your licensing contract.
 
+For Plan 1 and Plan 2 tier definitions, see
+[Service Plans and License Tiers Explained](service-plans-and-license-tiers.md).
+
 ## Typical included services in Microsoft 365 E7 (Enterprise 7)
 
 | Service domain | Typical included services and capabilities |

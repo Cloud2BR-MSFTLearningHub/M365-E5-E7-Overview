@@ -30,6 +30,9 @@ This page is a planning guide. Exact service entitlement can vary by agreement,
 region, and add-on selection. Validate your final entitlement in official
 service description documentation and your contract.
 
+For Plan 1 and Plan 2 tier definitions, see
+[Service Plans and License Tiers Explained](service-plans-and-license-tiers.md).
+
 ## Typical included services in Microsoft 365 E5 (Enterprise 5)
 
 | Service domain | Typical included services and capabilities |
