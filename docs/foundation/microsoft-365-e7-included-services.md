@@ -40,6 +40,49 @@ service descriptions and your licensing contract.
 | Advanced compliance operations | Expanded policy, lifecycle, and investigative coverage for highly regulated operations |
 | Enterprise operating analytics | Broader telemetry and control measurement for cross-domain operational governance |
 
+## Service-level verification for Microsoft 365 E7 (Enterprise 7)
+
+Microsoft publishes the exact service list for this offer on the Microsoft 365
+E7 (Enterprise 7) plan page and in tenant licensing views. Because exact
+availability can differ by agreement and region, confirm each named service
+below before documenting it as entitled for your organization.
+
+| Service domain to verify | Named Microsoft service examples | What to confirm in the tenant |
+| --- | --- | --- |
+| Productivity | Microsoft 365 Apps for enterprise, Exchange Online, SharePoint Online, OneDrive for Business, Microsoft Teams | The service plan is enabled for the target user group |
+| Identity | Microsoft Entra ID (Identity) Plan 2, Conditional Access, Privileged Identity Management | Required features are present and licensing is assigned to administrators and protected users |
+| Endpoint | Windows 11 Enterprise, Microsoft Intune Plan 1, Microsoft Defender for Endpoint Plan 2 | Device licensing, enrollment, and security policy scope are aligned |
+| Security operations | Microsoft Defender for Office 365 Plan 2, Microsoft Defender for Identity, Microsoft Defender for Cloud Apps | Detection and response services are available and connected to operating workflows |
+| Compliance | Microsoft Purview Information Protection, Microsoft Purview Data Loss Prevention, Microsoft Purview eDiscovery Premium | Required compliance portal features and role assignments are active |
+| Analytics | Power BI (Business Intelligence) Pro and Microsoft 365 usage reporting | Reporting service plans, workspace access, and retention expectations are set |
+
+## How to confirm what is included for your E7 license
+
+1. Open the Microsoft 365 admin center and locate the E7 (Enterprise 7)
+	subscription under Billing.
+2. Open the product details and export or record the enabled service-plan list.
+3. Compare that list with the [Microsoft 365 E7 for Enterprise](https://www.microsoft.com/en-us/microsoft-365/enterprise/e7) plan page.
+4. Validate region-specific service availability and add-on requirements with
+	the licensing reseller or Microsoft account team.
+5. Publish the confirmed catalog to your internal service portfolio, including
+	owner, activation state, and support path for each service.
+
+## How E7 service activation works
+
+1. Assign the E7 (Enterprise 7) license to a managed pilot group.
+2. Enable only the service plans needed for the pilot outcome.
+3. Configure prerequisite identity, endpoint, security, and compliance policies.
+4. Test with representative users, devices, and data classifications.
+5. Measure adoption, policy results, and support demand.
+6. Expand only after the governance owner accepts the operating evidence.
+
+## Why the service catalog matters
+
+The license name is not a deployment plan. The confirmed service-plan catalog
+defines which services users can access, while configuration determines what
+they can do safely. Keep the catalog under change control whenever Microsoft
+updates the offer, a regional availability rule changes, or an add-on is added.
+
 ## How Microsoft 365 E7 (Enterprise 7) works operationally
 
 1. Build on a stable Microsoft 365 E5 (Enterprise 5) baseline.
