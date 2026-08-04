@@ -1,62 +1,54 @@
-# org-repo-template
+# Microsoft 365 E5 (Enterprise 5) and E7 (Enterprise 7) Overview
 
 Atlanta, USA
 
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-04-07
+Last updated: 2026-08-04
 
 ----------
 
-> Organizational repo ([Cloud2BR Open Source Microsoft Cloud Sandbox - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)) template with automated pipelines (update date, update counter, notebook/markdown review, formatting checks, etc). Includes a general README structure with preferred header and counter badge. Ensures consistency, automation, and best practices across all org projects.
+This repository provides demos and practical guidance for Microsoft 365 E5
+(Enterprise 5) and Microsoft 365 E7 (Enterprise 7) setup across enterprise
+scenarios.
 
-## Workflow Summary
+## Disclaimer
 
-| Workflow | Trigger | What it does |
-| --- | --- | --- |
-| `.github/workflows/validate_and_fix_markdown.yml` | Pull requests to `main` | Runs `markdownlint`, auto-fixes Markdown style issues when possible, validates the required header block for every tracked Markdown file, and pushes any fixes back to the PR branch. |
-| `.github/workflows/update-md-date.yml` | Pull requests to `main` | Looks at the full PR diff, updates the `Last updated:` line inside the standard Markdown header block for changed Markdown files, and pushes the result back to the PR branch. |
-| `.github/workflows/validate_and_fix_notebook.yml` | Pull requests to `main` | Validates Jupyter notebooks, normalizes widget metadata when needed, and commits notebook-format fixes back to the PR branch. |
-| `.github/workflows/use-visitor-counter.yml` | Pull requests to `main` and manual runs | Runs the vendored visitor-counter script stored in this repo to refresh Markdown counter badges and `metrics.json`, then commits the updated repository traffic data. |
-| `.github/workflows/deploy-github-pages.yml` | Push and pull requests to `main`, and manual runs | Builds the MkDocs Material documentation site with `mkdocs build --strict` and, on `main`, deploys it to GitHub Pages. |
+These demos are intended as a guide. For official guidance, support, or more
+detailed information, please refer to Microsoft official documentation or
+contact Microsoft directly.
 
-## Documentation site (GitHub Pages)
+## Documentation sections
 
-> This template ships a ready-to-use MkDocs Material documentation site that inherits the organization's layout, colors, and last-updated date. The site is published to GitHub Pages by the `deploy-github-pages.yml` workflow.
+- Home
+- Overview
+- Foundation
+- Implementation
+- Governance
+- Operations
 
-| File or folder | Purpose |
-| --- | --- |
-| `mkdocs.yml` | Site configuration: name, navigation, theme palette, and Markdown extensions. Update `site_name`, `site_url`, `repo_url`, and `repo_name` per repository. |
-| `requirements.txt` | Python dependencies (MkDocs Material and Pymdown extensions) used by the build. |
-| `docs/` | Markdown pages served on the site. Each page keeps the standard header block. |
-| `docs/assets/css/custom.css` | Organization theme: navy and blue palette, wide layout, greyed navigation section titles, and the last-updated caption. |
-| `docs/assets/js/logo-link.js` | Points the header logo to the organization and opens it in a new tab. |
-| `docs/assets/js/external-links.js` | Opens external links in a new tab with `noopener noreferrer`. |
+## Local validation
 
-To publish a new repository from this template, update `mkdocs.yml`, add pages under
-`docs/` and to the `nav`, then set the repository **Pages** source to **GitHub Actions**.
-
-## Required Markdown Header
-
-> Within this org, every tracked Markdown file must include the following block immediately below the main `# Title` line. The location line can vary, but it must exist. The GitHub badge line, the `Cloud2BR OSS - Learning Hub` org link line, the date format, and the separator are org-wide standard and must match this structure exactly. The `Validate and Fix Markdown` workflow checks every tracked `.md` file against this header pattern on pull requests.
-
-```md
-# Document Title
-
-City, Country
-
-[![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
-[Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
-
-Last updated: YYYY-MM-DD
-
-----------
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+mkdocs build --strict
 ```
 
-<!-- START BADGE -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Total%20views-40-limegreen" alt="Total views">
-  <p>Refresh Date: 2026-04-07</p>
-</div>
-<!-- END BADGE -->
+## Local preview
+
+```powershell
+mkdocs serve
+```
+
+## Publish model
+
+Pushes to `main` trigger GitHub Actions and publish this hub to GitHub Pages.
+
+## Primary references
+
+- [Microsoft 365 Enterprise plans](https://www.microsoft.com/en-us/microsoft-365/enterprise)
+- [Microsoft 365 licensing guidance](https://learn.microsoft.com/en-us/microsoft-365/commerce/licenses/subscriptions-and-licenses)
+- [Office and Microsoft 365 service descriptions](https://learn.microsoft.com/en-us/office365/servicedescriptions/)

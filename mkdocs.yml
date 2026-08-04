@@ -1,9 +1,9 @@
 # Update site_name, site_url, repo_url, and repo_name for each new repository.
-site_name: Documentation Hub
-site_description: Overview and setup documentation for this project.
-site_url: https://cloud2br-msftlearninghub.github.io/org-repo-template/
-repo_url: https://github.com/Cloud2BR-MSFTLearningHub/org-repo-template
-repo_name: Cloud2BR-MSFTLearningHub/org-repo-template
+site_name: Microsoft 365 E5 (Enterprise 5) and E7 (Enterprise 7) Setup and Overview Hub
+site_description: Demos and practical setup guidance for Microsoft 365 E5 (Enterprise 5) and E7 (Enterprise 7) adoption across enterprise scenarios.
+site_url: https://cloud2br-msftlearninghub.github.io/M365-E5-E7-Overview/
+repo_url: https://github.com/Cloud2BR-MSFTLearningHub/M365-E5-E7-Overview
+repo_name: Cloud2BR-MSFTLearningHub/Microsoft 365 E5 (Enterprise 5) and E7 (Enterprise 7) Overview
 docs_dir: docs
 site_dir: site
 copyright: Copyright &copy; 2026 <a href="https://github.com/Cloud2BR-MSFTLearningHub" target="_blank" rel="noopener">Cloud2BR OSS - Learning Hub</a>
@@ -46,3 +46,17 @@ extra:
 nav:
   - Home: index.md
   - Overview: overview.md
+  - Foundation:
+    - License Overview and Service Plan: foundation/license-overview-and-service-plan.md
+    - Capability Matrix and Workloads: foundation/capability-matrix-and-workloads.md
+    - Identity and Access Baseline: foundation/identity-and-access-baseline.md
+  - Implementation:
+    - Tenant Readiness and Prerequisites: implementation/tenant-readiness-and-prerequisites.md
+    - Setup Across Enterprise Scenarios: implementation/setup-across-enterprise-scenarios.md
+    - Deployment and Adoption Wave Plan: implementation/deployment-and-adoption-wave-plan.md
+  - Governance:
+    - Compliance and Data Protection Controls: govern/compliance-and-data-protection-controls.md
+    - Operations and Measurement Model: govern/operations-and-measurement-model.md
+  - Operations:
+    - Support Escalation and Change Management: operations/support-escalation-and-change-management.md
+    - Continuous Improvement Playbook: operations/continuous-improvement-playbook.md
