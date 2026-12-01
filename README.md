@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-01
 
 ----------
 
@@ -18,6 +18,19 @@ scenarios.
 > These demos are intended as a guide. For official guidance, support, or more
 detailed information, please refer to Microsoft official documentation or
 contact Microsoft directly.
+
+## Why consider Microsoft 365 E7?
+
+E7 combines Microsoft 365 E5 with Microsoft 365 Copilot, Microsoft Entra Suite,
+and Microsoft Agent 365. It can help organizations bring work-grounded AI,
+identity governance, and agent oversight together on an existing security and
+compliance foundation. E5 remains a strong option for users who do not need
+those additions; compare E7 with E5 plus the applicable add-ons for each persona.
+
+Start with the [E7 guide](docs/foundation/microsoft-365-e7-included-services.md)
+for a comparison, architecture, rollout checklist, pilot scenarios, and cost
+considerations. Entitlements, Teams variants, and consumption charges vary;
+verify your agreement and current Microsoft product terms.
 
 ## Local validation
 

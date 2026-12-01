@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-01
 
 ----------
 
@@ -31,6 +31,18 @@ Microsoft 365 E7 (Enterprise 7) capability sets.
 | Network | Connectivity, proxy path, and endpoint allow-list posture |
 | Endpoint | Device enrollment model and baseline compliance settings |
 | Operations | Service desk process and change calendar readiness |
+
+## Additional E7 readiness
+
+| Domain | Pilot preparation |
+| --- | --- |
+| Entitlement | Confirm E7 seat availability, Teams variant, enabled service plans, existing add-ons, and group-assignment errors. |
+| Copilot data access | Review SharePoint and OneDrive permissions, external sharing, sensitive data, and oversharing before work-grounded AI use. |
+| Agent governance | Define agent owners, approval, access reviews, lifecycle, incident response, and consumption budgets. |
+| Entra Suite | Identify the identity governance and secure access scenarios to pilot; validate prerequisites, roles, and rollback. |
+
+Use the [E7 guide](../foundation/microsoft-365-e7-included-services.md) for
+pilot tests and licensing boundaries.
 
 ## Setup checklist
 

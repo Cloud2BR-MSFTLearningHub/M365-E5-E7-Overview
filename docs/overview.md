@@ -5,7 +5,7 @@ Atlanta, USA
 [![GitHub](https://img.shields.io/badge/--181717?logo=github&logoColor=ffffff)](https://github.com/)
 [Cloud2BR OSS - Learning Hub](https://github.com/Cloud2BR-MSFTLearningHub)
 
-Last updated: 2026-08-04
+Last updated: 2026-12-01
 
 ----------
 
@@ -30,8 +30,8 @@ and compliance capabilities into an integrated operating model.
 
 | License tier | Typical inclusion scope in this hub planning model |
 | --- | --- |
-| Microsoft 365 E5 (Enterprise 5) | Enterprise baseline for identity, endpoint, security, compliance, and collaboration controls |
-| Microsoft 365 E7 (Enterprise 7) | Expanded depth for advanced operations, complex governance, and larger-scale enterprise optimization |
+| Microsoft 365 E5 (Enterprise 5) | Advanced enterprise productivity, identity, security, and compliance foundation; Copilot and other additions may be licensed separately. |
+| Microsoft 365 E7 (Enterprise 7) | Combines E5, Microsoft 365 Copilot, Microsoft Entra Suite, and Microsoft Agent 365 for eligible users. |
 
 For detailed tier-by-tier rollout design, use the Foundation page:
 [License Overview and Service Plan](foundation/license-overview-and-service-plan.md).
@@ -45,6 +45,13 @@ For service-level inclusion detail, use:
 
 Organizations need a repeatable way to plan licensing outcomes, deploy controls,
 and govern operations across different regions, risk profiles, and workloads.
+
+E7 is relevant when a user needs work-grounded Copilot, additional
+identity governance and secure access, and agent oversight alongside E5.
+It is not a substitute for configuring protection or reviewing data access.
+E5 or E5 plus selected add-ons may be a better fit for other users. See
+[Why E7?](foundation/microsoft-365-e7-included-services.md) for a decision
+matrix, architecture, deployment examples, and cost boundaries.
 
 ## How it works
 
