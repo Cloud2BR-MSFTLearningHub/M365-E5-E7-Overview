@@ -37,7 +37,7 @@ For Plan 1 and Plan 2 tier definitions, see
 
 | Service domain | Typical included services and capabilities |
 | --- | --- |
-| Productivity and collaboration | Exchange Online, SharePoint Online, OneDrive for Business, Microsoft Teams, Office applications |
+| Productivity and collaboration | Exchange Online, SharePoint Online, OneDrive for Business, Office applications, and Teams where included in the purchased offer |
 | Identity and access | Microsoft Entra identity controls, Conditional Access, identity protection, privileged role workflows |
 | Endpoint and application management | Microsoft Intune for device compliance, application protection, and configuration policy |
 | Threat protection and detection | Microsoft Defender capabilities for endpoint, identity, and collaboration threat protection |
@@ -56,7 +56,7 @@ service plans must be confirmed in the tenant before assignment.
 | Email and calendaring | Exchange Online Plan 2 | Provides enterprise mailbox, calendar, archive, and compliance-related email capabilities |
 | Content and intranet | SharePoint Online Plan 2 | Stores team and intranet content with sharing and lifecycle controls |
 | Personal work files | OneDrive for Business Plan 2 | Provides individual cloud storage, sharing controls, and content recovery options |
-| Meetings and chat | Microsoft Teams | Enables chat, meetings, calling integration, channels, and collaborative workspaces |
+| Meetings and chat | Microsoft Teams, where included or separately licensed | Enables chat, meetings, calling integration, channels, and collaborative workspaces |
 | Endpoint operating system | Windows 11 Enterprise | Provides enterprise device controls and Windows security capabilities for eligible devices |
 | Device management | Microsoft Intune Plan 1 | Applies enrollment, configuration, compliance, and application protection policy |
 | Identity and access | Microsoft Entra ID (Identity) Plan 2 | Supports Conditional Access, identity protection, privileged access, and identity governance features |
@@ -77,8 +77,9 @@ activation sequence is:
 
 1. Assign Microsoft 365 E5 (Enterprise 5) to the pilot group.
 2. Confirm the required Exchange Online, SharePoint Online, OneDrive for
-	Business, Microsoft Teams, Microsoft Intune, and Microsoft Entra service
-	plans are enabled.
+	Business, Microsoft Intune, and Microsoft Entra service plans are enabled.
+	If Teams is needed, verify the purchased Teams variant or separate license
+	and enable the applicable service plan.
 3. Apply Conditional Access, device compliance, and collaboration policies in
 	report or pilot scope.
 4. Configure Microsoft Defender and Microsoft Purview policies before enforcing

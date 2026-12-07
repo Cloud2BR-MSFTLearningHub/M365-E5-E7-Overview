@@ -16,6 +16,7 @@ Last updated: 2026-08-04
 - [Microsoft 365 service descriptions](https://learn.microsoft.com/en-us/office365/servicedescriptions/)
 - [Microsoft 365 E5 for Enterprise](https://www.microsoft.com/en-us/microsoft-365/enterprise/e5)
 - [Microsoft 365 E7 for Enterprise](https://www.microsoft.com/en-us/microsoft-365/enterprise/e7)
+- [Microsoft Intune licensing plans](https://learn.microsoft.com/en-us/intune/fundamentals/licensing)
 
 </details>
 
@@ -52,7 +53,7 @@ must be checked in that service's official description.
 | Exchange Online | Enterprise email, calendar, and baseline mailbox capabilities | Broader mailbox, archive, compliance, and governance capability set | Confirm mailbox, archive, and retention configuration separately |
 | SharePoint Online | Core site, document, sharing, and collaboration capabilities | Expanded enterprise content, governance, and administration capabilities | Configure site sharing, lifecycle, and external-access rules after assignment |
 | OneDrive for Business | Core personal work-file storage and sharing | Broader enterprise storage, recovery, and governance capabilities | Apply sharing, retention, and device access policy after assignment |
-| Microsoft Intune | Device enrollment, compliance, configuration, and application management baseline | Some Microsoft offerings use additional suites or add-ons rather than a universal Intune Plan 2 | Check the tenant catalog for exact Intune service-plan and suite entitlement |
+| Microsoft Intune | Device enrollment, compliance, configuration, and application management baseline | Intune Plan 2 adds advanced endpoint capabilities to Plan 1; the Intune Suite includes Plan 2 and additional capabilities | Check the current Intune licensing guide and tenant catalog for feature, add-on, and entitlement requirements |
 | Microsoft Defender for Endpoint | Product-specific lower tier may provide foundational endpoint protection | Plan 2 commonly represents advanced endpoint detection, investigation, and response capability | Connect devices, configure protection policies, and validate alert operations |
 | Microsoft Defender for Office 365 | Plan 1 commonly focuses on baseline protection for email and collaboration | Plan 2 commonly adds richer investigation, simulation, automation, and response workflows | Configure anti-phishing, safe-link, safe-attachment, and investigation workflows |
 | Microsoft Entra ID (Identity) | Plan 1 commonly provides enterprise access and application control features | Plan 2 commonly adds identity protection, privileged governance, and advanced identity capabilities | Assign roles and deploy Conditional Access before relying on the entitlement |
