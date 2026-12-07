@@ -12,8 +12,8 @@ Last updated: 2026-08-04
 <details markdown>
 <summary>References</summary>
 
-- [Microsoft 365 adoption guidance](https://learn.microsoft.com/en-us/microsoft-365/solutions/adoption-guide/adoption-guide)
-- [Microsoft 365 change management](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-change-management-overview)
+- [Microsoft 365 adoption guidance](https://adoption.microsoft.com/en-us/microsoft-365/)
+- [Microsoft 365 change management](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/plan-for-change-management)
 
 </details>
 

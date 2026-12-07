@@ -13,7 +13,7 @@ Last updated: 2026-12-01
 <summary>References</summary>
 
 - [Set up your Microsoft 365 tenant](https://learn.microsoft.com/en-us/microsoft-365/admin/setup/setup)
-- [Microsoft 365 admin center overview](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/about-admin-center)
+- [Microsoft 365 admin center overview](https://learn.microsoft.com/en-us/microsoft-365/admin/admin-overview/admin-center-overview)
 - [Microsoft 365 network connectivity principles](https://learn.microsoft.com/en-us/microsoft-365/enterprise/microsoft-365-network-connectivity-principles)
 
 </details>

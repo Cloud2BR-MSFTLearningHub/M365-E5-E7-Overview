@@ -13,7 +13,7 @@ Last updated: 2026-08-04
 <summary>References</summary>
 
 - [Microsoft 365 admin help and support](https://learn.microsoft.com/en-us/microsoft-365/admin/get-help-support)
-- [Service health and message center](https://learn.microsoft.com/en-us/microsoft-365/admin/health/read-service-health)
+- [Service health and message center](https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health)
 
 </details>
 
